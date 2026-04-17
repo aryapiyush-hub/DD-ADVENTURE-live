@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guest Reflections | Night Mode</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#84583e", // Primary Bronze
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1d1815", // Base dark, will be overlaid with Deep Royal Purple
+                        "royal-purple": "#1a0b2e",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .letter-glow {
+            box-shadow: 0 0 20px rgba(132, 88, 62, 0.15);
+            background: linear-gradient(145deg, rgba(44, 37, 33, 1) 0%, rgba(29, 24, 21, 1) 100%);
+        }
+        .masonry-grid {
+            column-count: 1;
+            column-gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                column-count: 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                column-count: 3;
+            }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body class="font-display bg-royal-purple text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/30 px-6 md:px-20 py-4 bg-royal-purple/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<span class="material-symbols-outlined text-3xl">auto_stories</span>
+</div>
+<a href="../index.html" class="hover:opacity-80 transition-opacity"><h2 class="text-slate-100 text-xl font-bold leading-tight tracking-[-0.015em]">Guest Reflections</h2></a>
+</div>
+<div class="flex flex-1 justify-end items-center gap-6">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-slate-100/70 hover:text-primary transition-all hover:scale-110" href="explore_tunisia.html" title="Travel Experiences">
+<span class="material-symbols-outlined text-2xl">explore</span>
+</a>
+<a class="text-slate-100/70 hover:text-primary transition-all hover:scale-110" href="private_aviation_night_mode_1.html" title="Aviation">
+<span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+</a>
+<a class="text-slate-100/70 hover:text-primary transition-all hover:scale-110" href="sanctuaries_night_mode.html" title="Luxury Estates">
+<span class="material-symbols-outlined text-2xl">villa</span>
+</a>
+<a class="text-slate-100/70 hover:text-primary transition-all hover:scale-110" href="the_fleet_night_mode.html" title="Marine Fleet">
+<span class="material-symbols-outlined text-2xl">directions_boat</span>
+</a>
+<a class="text-slate-100/70 hover:text-primary transition-all hover:scale-110" href="the_journal_night_mode.html" title="Editorial Journal">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</a>
+</nav>
+<button class="hidden md:block px-6 py-2 border border-primary/40 text-primary text-sm font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all rounded-sm">Inquire</button><button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/20 text-primary border border-primary/40 hover:bg-primary/30 transition-all">
+<span class="material-symbols-outlined">light_mode</span>
+</button>
+</div>
+</header>
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-6 py-12">
+<!-- Hero Title -->
+<div class="text-center mb-16">
+<span class="text-primary font-semibold tracking-widest uppercase text-xs">Testimonials</span>
+<h1 class="text-slate-100 tracking-tight text-4xl md:text-5xl font-extrabold mt-2 mb-4">Voices from the Estate</h1>
+<p class="text-slate-400 max-w-lg mx-auto text-lg">Hand-written memories captured by candlelight, preserved for eternity in our guest chronicles.</p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex justify-center mb-12">
+<div class="inline-flex bg-background-dark/50 p-1 rounded-xl border border-primary/20">
+<button class="px-6 py-2 rounded-lg bg-primary text-white font-bold text-sm shadow-lg">All Reviews</button>
+<button class="px-6 py-2 rounded-lg text-slate-400 font-bold text-sm hover:text-slate-200 transition-colors">Handwritten</button>
+<button class="px-6 py-2 rounded-lg text-slate-400 font-bold text-sm hover:text-slate-200 transition-colors">Digital Logs</button>
+</div>
+</div>
+<!-- Masonry Layout of Letters -->
+<div class="masonry-grid">
+<!-- Review 1 -->
+<div class="masonry-item">
+<div class="letter-glow p-8 rounded-xl border border-primary/20 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-primary">format_quote</span>
+</div>
+<p class="text-primary text-2xl font-bold leading-snug mb-4 italic">"A magical stay under the stars."</p>
+<p class="text-slate-300 leading-relaxed mb-6 font-light">The attention to detail and the warm glow of the room made us feel like royalty. Every evening felt like a step back into a more elegant era.</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="size-10 rounded-full bg-cover bg-center" data-alt="Portrait of a smiling couple" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD5ROxgRyQXd0W81LS2DegVM6Y0SZvyXE0J6yF7JPRwviPh4OjyXNrPxvWZ5Cau4gsuQ1uknA-13lOkcltpKjbwgUmXNDSZ58c2RWK9xB5ivjKBQlxu4KqT3SYEv2emeoB7DgNDfx12ZnaVw4nDlRgH13xHYh_h7XCPOXpjg9gSFvoKZIZOFILlK70zx6u3yOAlyIbxlzPAGWLjjIQ50vcgVtm48KJuAxo-t-Neo1kf6YTWE4Q3X0XdqOIEjaPby2DOeA-zZaT_MZZ_')"></div>
+<div>
+<p class="text-slate-100 font-bold text-sm">The Sterling Family</p>
+<p class="text-primary/70 text-xs">October 2023</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="masonry-item">
+<div class="letter-glow p-8 rounded-xl border border-primary/20 relative overflow-hidden group">
+<p class="text-primary text-2xl font-bold leading-snug mb-4 italic">"The warmth of the hearth stayed with us."</p>
+<p class="text-slate-300 leading-relaxed mb-6 font-light">We spent hours by the fireplace, reading and reflecting. The silence here is a gift we didn't know we needed.</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="size-10 rounded-full bg-cover bg-center" data-alt="Portrait of a solo traveler" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBdVA6xq8avg_mSJ1aHqZPrUuY1VIVaxT_LS28O90bgdHncwmnVLfdrtU06292ioxq9toVEB26aSDJFXcigV51Es_DGFe-RtSjannusHxYk_XV3hX2UA18JB0xEk-OaRQyIphs2emEmyxBBQUKbcEdb2xDKlQy2E3wawfuhiHTysW2TSqQuPXicUOiN3Ld4BpiYihK6NAP912KDgq9WfzjA1NXHE6lwNNcPLKnxZ0ro14yV9dC3w1AGywmqdy8BOne8kfITh2ZRKSTP')"></div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Julian Vane</p>
+<p class="text-primary/70 text-xs">November 2023</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="masonry-item">
+<div class="letter-glow p-8 rounded-xl border border-primary/20 relative overflow-hidden group">
+<div class="aspect-video mb-6 rounded-lg bg-cover bg-center border border-primary/10" data-alt="Atmospheric photo of a dimly lit library" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBO65O8qpLbXfUSVNMiB9i5nSfBjMovhK4sWt1r9ORkM4ipDnxOuFZ7pc6nYYt3NMDARVv5tqGO8QT4K3MQal3eJ1qw_RdDvPReURsJAuVt0uPTJRV8sn8dey4g7NtjmzfQXOjI-7RbnXTdApcLQLeS7LBp_RKud_N6yc_egeUxCYkECih6ivHSdK99kr1SpNcYBV4mA5pmz0puSjEkmy7CppR8BWv4BBd8UyKEib8-yfE_RAhr_-EpelgkM5RBjpKElkRqMsorkYEy')"></div>
+<p class="text-primary text-2xl font-bold leading-snug mb-4 italic">"Exquisite details and royal comfort."</p>
+<p class="text-slate-300 leading-relaxed mb-6 font-light">From the silk linens to the morning tea service, everything was perfection. A sanctuary for the soul.</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="size-10 rounded-full bg-cover bg-center" data-alt="Portrait of an elderly woman" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxpJKbeD8iuX_OIOVCdoVhjAR3MmPTB3T7n5Yw64z53egChu0l7otJn9Wyn8Uxbk4geJqt9N_mqvezxY0xuFbALGMEXO_k7vcJtzNqmIYIT6vXFKQeUKXnc-E7nk-bnxJQZlxSHTuHkS1w7857VvuohO4f_bwod2Qdzt7F4DkidvFj-xGxDhak_JEZca8VBkjtlcMqBnJvLRKFap4lrGG6SoWI3ByRJ102d2u_uEASrtOMddOl537Wltlh199SomYB_uPqV8PkSYsA')"></div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Lady Elara Finch</p>
+<p class="text-primary/70 text-xs">December 2023</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Review 4 -->
+<div class="masonry-item">
+<div class="letter-glow p-8 rounded-xl border border-primary/20 relative overflow-hidden group">
+<p class="text-primary text-2xl font-bold leading-snug mb-4 italic">"A candlelit retreat like no other."</p>
+<p class="text-slate-300 leading-relaxed mb-6 font-light">The estate at night is simply breathtaking. The shadows dance on the stone walls in a way that feels living and breathing.</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="size-10 rounded-full bg-cover bg-center" data-alt="Portrait of a young architect" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIydwMhxeZTwfXfie7dPy6uenoHEp290X8scV696D4I4HOm6F6XT9i3Frt_YxpbK0TN0XVQcWP4tOG114yfCFbKhYyD04CPIPSna_g9YjstfFsxn5TWgzzfwhtvESn0LHE4tPjYk8NmSoemgDy9u-kUdVZ3htPbkO6Qty20I4R5tq4aPrJOtdaVHAHsVM1xTr0jbwJIjYS5tFIng5tRzhx16XwcdH5cZVEsenjwsFf5jdVjqX9_-467iKE1I0c12WqfqwMKQxqZaZB')"></div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Marcus Thorne</p>
+<p class="text-primary/70 text-xs">January 2024</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Review 5 -->
+<div class="masonry-item">
+<div class="letter-glow p-8 rounded-xl border border-primary/20 relative overflow-hidden group">
+<p class="text-primary text-2xl font-bold leading-snug mb-4 italic">"Timeless elegance."</p>
+<p class="text-slate-300 leading-relaxed mb-6 font-light">Finding a place that values silence and history this much is rare. We will be returning every winter.</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="size-10 rounded-full bg-cover bg-center" data-alt="Portrait of a couple in formal attire" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrQCHxr41wnOtRkxZXc1I4bglwzStEkyB3IA1c2Av9DCUfqC2kHlYeSr9Hl5STPfbZ-M-LHrKEVIZvBlF-oahvznHfFV62SmkXarR384haOPbxd2VQ0uz1GUtmXRjGlCn23QtmlBePnUmhAU-PQWEWzE6gfeG81JyVbzjVVrezy9G7fyjN1GdrKvvgmBxpXpdYYZZRL4bLdVCK9zCOgJBDLEmmuhzTn6N9S5KC73o8CdUOkok_ebpYJZGc2phIcp4YXUIOPSaTcS5v')"></div>
+<div>
+<p class="text-slate-100 font-bold text-sm">The Hallowayes</p>
+<p class="text-primary/70 text-xs">February 2024</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Review 6 -->
+<div class="masonry-item">
+<div class="letter-glow p-8 rounded-xl border border-primary/20 relative overflow-hidden group">
+<div class="aspect-[4/3] mb-6 rounded-lg bg-cover bg-center border border-primary/10" data-alt="Vibrant photo of a garden at dusk" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWaodHlBsZfCxn9-SyRrm5UDFOTS8g__AHRzo99KMPidCuEPcF8x4TJCFuv5EWoM96FTN-cKMOrC_sQgGdb0Q5QBW6SsnqhRH-hXKftlMchKM9SdOeSin68C8c1wo3h6D-J27AqB6L_q-JyLEZh8Y3FiAfmYPTOsxgECnJ4kViXhWl2YXVwgstq58l5BWXfScivdJrl4mjcuVVc9DWqVXgZnSmHTL1s9Hk4jixELnK6mJna80dFUw3TW0j3q3L-zx-Js7b_Eoi584p')"></div>
+<p class="text-primary text-2xl font-bold leading-snug mb-4 italic">"The garden at dusk is a masterpiece."</p>
+<p class="text-slate-300 leading-relaxed mb-6 font-light">The transition from day to night in the courtyard is something everyone must witness once in their life.</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="size-10 rounded-full bg-cover bg-center" data-alt="Portrait of a painter" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCNk2GHPpnXenvXLkRuQq0bXp9U8MakaId4xYUutdYRwcqwrv9FQxDku2r13_6qnytou6hBuVFuRNcToqn-ajSSdU9kz6qKDuBfyZ-69Fuw23Z8FvRok9_hDEMGPKHYUkccRZDSrMw30yvSCTsVa0eJuQeLD18YVSeo0aplDjtWQ9PNorrGdNJuYoSqZWv_ylgn9BE40-cpRttX4NLaYGbNK7T6GQtBFoLsaWFk84RTgny_nrW7kIkMTXGu8yMRui6RUAkegmlq0Auc')"></div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Isabella Rossi</p>
+<p class="text-primary/70 text-xs">March 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="mt-20 p-12 rounded-2xl border border-primary/30 bg-background-dark/40 text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at center, #84583e 0%, transparent 70%);"></div>
+<h3 class="text-2xl font-bold text-slate-100 mb-4">Share Your Experience</h3>
+<p class="text-slate-400 mb-8 max-w-md mx-auto">Every journey leaves a mark. Help us fill the next chapter of our guest book with your story.</p>
+<button class="bg-primary hover:bg-primary/80 text-white px-10 py-4 rounded-xl font-bold text-lg transition-all transform hover:scale-105 shadow-xl shadow-primary/20">
+                    Write a Reflection
+                </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-primary/20 py-12 px-6 md:px-20 bg-background-dark">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-4 text-primary opacity-50">
+<span class="material-symbols-outlined text-2xl">auto_stories</span>
+<span class="text-sm font-bold tracking-widest uppercase">The Guest Chronicles</span>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#">Terms</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-sm" href="inquiry_night_mode.html">Contact</a>
+</div>
+<p class="text-slate-600 text-sm">© 2024 Guest Reflections. All nights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

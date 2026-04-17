@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stellar Aero - Nocturnal Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#84583e", // Bronze interactive elements
+                        "background-light": "#1a1625", // Deep Royal Purple undertone
+                        "background-dark": "#0f0d14",  // Deepest night purple-black
+                        "luxury-purple": "#2d2438",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(45, 36, 56, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(132, 88, 62, 0.2);
+        }
+        .bronze-gradient {
+            background: linear-gradient(135deg, #84583e 0%, #5d3e2c 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between border-b border-primary/20 px-6 py-4 lg:px-20 bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl">flight_takeoff</span>
+</div>
+<a href="../index.html" class="hover:opacity-80 transition-opacity"><h2 class="text-xl font-extrabold tracking-tighter text-slate-100 uppercase">Stellar Aero</h2></a>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center justify-center" href="explore_tunisia.html" title="Travel Experiences">
+<span class="material-symbols-outlined text-2xl">public</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center justify-center" href="private_aviation_night_mode_1.html" title="Aviation">
+<span class="material-symbols-outlined text-2xl">flight</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center justify-center" href="sanctuaries_night_mode.html" title="Luxury Estates">
+<span class="material-symbols-outlined text-2xl">villa</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center justify-center" href="the_fleet_night_mode.html" title="Marine Fleet">
+<span class="material-symbols-outlined text-2xl">sailing</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center justify-center" href="the_journal_night_mode.html" title="Editorial Journal">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full p-2 bg-luxury-purple text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full border-2 border-primary p-0.5">
+<div class="h-full w-full rounded-full bg-cover bg-center" data-alt="Sophisticated male portrait in evening attire" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbIRGllhsyLXBrxS1OPYViBWQHlZZgTtwFfG5DgViNngLsrxWRGrAyz9aTM8OanMO0SqEeGr1zCBNbnIquNXaSKoX3x_veNeSLh7lRYKaDcoWGJgW8nctNuVbOp0JKi1462S70b6GCArZ162yrHcyxLmK6XE80RYKPbZhDdeta-8qKPQEBjazQlN7CSOoJr5c-BQ7Vz0u0xM8JMQmFDeoJSOrdR8jcWYgsdmDNDeVkubQinO9ZzvB7iU_zlaV7d_6X-HB00OkTSAi0')"></div>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col lg:flex-row">
+<!-- Sidebar Menu (Hidden on mobile) -->
+<aside class="hidden lg:flex w-72 flex-col gap-6 p-8 border-r border-primary/10 bg-luxury-purple/20">
+<div class="flex flex-col gap-1">
+<h3 class="text-xs font-bold uppercase tracking-widest text-primary/60">Membership</h3>
+<p class="text-lg font-bold text-slate-100">Alexander Knight</p>
+<div class="flex items-center gap-2 text-xs text-primary">
+<span class="material-symbols-outlined text-sm">stars</span>
+<span>ELITE NOCTURNE</span>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary text-white shadow-lg shadow-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium">Command Center</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-400 hover:bg-luxury-purple/40 hover:text-slate-100 transition-all" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-medium">My Bookings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-400 hover:bg-luxury-purple/40 hover:text-slate-100 transition-all" href="#">
+<span class="material-symbols-outlined">dark_mode</span>
+<span class="font-medium">Night Routes</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-400 hover:bg-luxury-purple/40 hover:text-slate-100 transition-all" href="#">
+<span class="material-symbols-outlined">diamond</span>
+<span class="font-medium">Concierge</span>
+</a>
+</nav>
+<div class="mt-auto p-4 rounded-2xl glass-panel text-center">
+<p class="text-xs text-slate-400 mb-2">Next Scheduled Flight</p>
+<p class="text-sm font-bold text-white uppercase tracking-tighter">LHR <span class="text-primary">→</span> JFK</p>
+<p class="text-[10px] text-primary mt-1">OCT 24 | 23:45</p>
+</div>
+</aside>
+<!-- Main Content Section -->
+<section class="flex-1 p-6 lg:p-10 space-y-8 overflow-y-auto max-h-[calc(100vh-80px)]">
+<!-- Hero Section -->
+<div class="relative group h-96 w-full rounded-3xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Luxury jet interior with soft purple ambient lighting at night" style="background-image: linear-gradient(to right, rgba(15, 13, 20, 0.9), rgba(15, 13, 20, 0.2)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuB3UCJVBzAjEd-eP9h_GzVt8VXQ7LW6Ksxz1_y0m00aXNG3QSB0gGYGiHSlt347UdNis4csBTzp17G0RZz6KcC0v48exvzpI5kwtOkN1hKbm8uZMvFDTy4y4FfgUggRzqqMHb2eX2GX1m_-15ayuWD7J9W9dCmLS4qrdB93j_03t9TvKtmn93irRREueaL7p-VftVd1hA-GE8AQOCRqxuOBc7zIsu27rp_mXP2s7YFDTbezpK_-JmnpYbIvNCKHcMdWqN5hrewRyQjn')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="relative h-full flex flex-col justify-end p-8 lg:p-12 space-y-4">
+<span class="inline-block px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30 text-xs font-bold tracking-widest uppercase w-fit">Featured Experience</span>
+<h1 class="text-4xl lg:text-6xl font-black tracking-tight text-white leading-tight">The Night is Yours</h1>
+<p class="max-w-xl text-slate-300 text-lg leading-relaxed">Experience the serenity of midnight travel. Our bespoke nocturnal cabins are designed for restorative silence and celestial views.</p>
+<div class="flex gap-4 pt-4">
+<button class="bronze-gradient text-white px-8 py-3 rounded-full font-bold shadow-xl shadow-primary/20 hover:brightness-110 transition-all">Charter Now</button>
+<button class="bg-white/10 backdrop-blur-md text-white px-8 py-3 rounded-full font-bold border border-white/20 hover:bg-white/20 transition-all">Explore Fleet</button>
+</div>
+</div>
+</div>
+<!-- Booking & Availability -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
+<!-- Quick Search -->
+<div class="xl:col-span-2 glass-panel rounded-3xl p-8 flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">search</span>
+                            Quick Charter Search
+                        </h3>
+<div class="flex gap-2">
+<span class="h-2 w-2 rounded-full bg-green-500 animate-pulse"></span>
+<span class="text-[10px] text-slate-400 font-bold uppercase">14 Aircraft Ready</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Origin</label>
+<div class="bg-background-dark/50 border border-primary/20 p-3 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+<input class="bg-transparent border-none p-0 focus:ring-0 text-sm w-full" placeholder="London, LHR" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Destination</label>
+<div class="bg-background-dark/50 border border-primary/20 p-3 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">flight_land</span>
+<input class="bg-transparent border-none p-0 focus:ring-0 text-sm w-full" placeholder="Paris, CDG" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Departure Time</label>
+<div class="bg-background-dark/50 border border-primary/20 p-3 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<select class="bg-transparent border-none p-0 focus:ring-0 text-sm w-full appearance-none">
+<option class="bg-background-dark">Tonight (22:00 - 04:00)</option>
+<option class="bg-background-dark">Tomorrow Night</option>
+</select>
+</div>
+</div>
+</div>
+<button class="w-full bronze-gradient py-4 rounded-xl text-white font-black tracking-widest uppercase hover:opacity-90 transition-opacity">Find Midnight Corridors</button>
+</div>
+<!-- Featured Arrival -->
+<div class="glass-panel rounded-3xl overflow-hidden flex flex-col">
+<div class="h-48 w-full bg-cover bg-center" data-alt="Aerial night view of Paris Eiffel Tower lights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsumUn74U7r2aNRt7eOldO0LJRqT6GvFA_Bj4ENR776H55jvf_FfT349RiRa1V3klRIRXBMyBOe7oQaTnf5UFV7f90g4QBZq75A731zwYPhu473tN7Y2YyIad5zrw_TN1ScUDPwXTSAtpFZGFUOoKIgCPF1rFLtyw_38-yQUXAxOMfpI8KMdhxvhkMyYCSZJgH3TN6YTV4kGqAIkM9e7NM3YeVIUHdNrc0vymsKluIbqQIrTzbCttJKwHltxDHWij_ubvcg3GcrWlb')"></div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-primary font-bold text-sm tracking-tighter">MIDNIGHT EXPRESS</p>
+<h4 class="text-xl font-bold">Paris Corridor</h4>
+</div>
+<span class="bg-primary/20 text-primary px-2 py-1 rounded text-[10px] font-black italic">LAST SEAT</span>
+</div>
+<div class="flex flex-col gap-2 border-t border-primary/10 pt-4">
+<div class="flex justify-between text-xs">
+<span class="text-slate-400">Departure</span>
+<span class="text-slate-100 font-bold">23:30 Tonight</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-slate-400">Fleet</span>
+<span class="text-slate-100 font-bold">Gulfstream G650</span>
+</div>
+</div>
+<button class="w-full bg-slate-100 text-background-dark py-3 rounded-xl font-bold text-sm hover:bg-primary hover:text-white transition-all">Secure Passage</button>
+</div>
+</div>
+</div>
+<!-- Destinations Grid -->
+<div class="space-y-6">
+<div class="flex items-end justify-between">
+<div>
+<h3 class="text-2xl font-black tracking-tight">Celestial Routes</h3>
+<p class="text-slate-400 text-sm">Curated night-time destinations for the discerning traveler.</p>
+</div>
+<button class="text-primary font-bold text-sm flex items-center gap-1 hover:underline">
+                        View All Destinations <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Route Card 1 -->
+<div class="group relative h-72 rounded-2xl overflow-hidden cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Night skyline of Dubai with glowing skyscrapers" style="background-image: linear-gradient(to top, rgba(15, 13, 20, 0.9), transparent), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDyRV6mlg6N7XqZfZSmIFds67UkETpJ9Q5EXo10IkQS8T8_ktYYOZ7aQvp2hiHRn4ruJ7Q1A10ZwxJA5u5uj-arg24pbynYdpj1-3xm9IiPmtyMxiIXZxbo4dWNas-_4BQWoAfVAmuoyBsXAaF7AXr0RfwdmD0FSFS89LEmY4KxF_mBw4WfUyw2UF9zkLOTk5umxTWQQEiSOSD-vhI75nWlgIUSFcZIjt-DsZ5LpUzJDrttRCcl68R5hd4Ja3TyuXecoaOS2VZ3YoGv')"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="text-white font-bold text-lg">Dubai</p>
+<p class="text-primary text-xs font-medium">DXB • 7h 15m from LHR</p>
+</div>
+</div>
+<!-- Route Card 2 -->
+<div class="group relative h-72 rounded-2xl overflow-hidden cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Night skyline of New York City Manhattan" style="background-image: linear-gradient(to top, rgba(15, 13, 20, 0.9), transparent), url('https://lh3.googleusercontent.com/aida-public/AB6AXuARsE_JfD6hOy8QZOkoqTP3u_A9oz34XNVX905-oOYasKTyJYdCuQQpj27ayXKp9uJVDvG8tvYHZSDJ5EWWQ8lGXHeGgwTH_97GjrYRjPC0t2APXibPkwlPcGboXB5bRL072rxeDCZTZtGVpOAxzFP5kUOQDiPwsq-FD3bUmRWN1e3__nS3BvtJeE3MOe5b3rO1xg2tWAGz8kPdrm3H-ZiMoyTN9A9tFXltZub643tZZp7QbY89q9Q-A7Nv4VwYCcvs1wq1k_IKqq71')"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="text-white font-bold text-lg">New York</p>
+<p class="text-primary text-xs font-medium">JFK • 6h 45m from LHR</p>
+</div>
+</div>
+<!-- Route Card 3 -->
+<div class="group relative h-72 rounded-2xl overflow-hidden cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Tokyo city lights at night" style="background-image: linear-gradient(to top, rgba(15, 13, 20, 0.9), transparent), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDohn57i8y8PEOS1ivPJlT8Cz0QrzxAYZA8y2Ce9brUru9voaEYPcCVuKdDi3F-vVxgIKKsKULQNr6xrSJ7kbfu6Wjoo8FGMqK8Ab2DmO_jR5Knjwh4lcfg8Dn2V8Dy2tTa4SJa9l7hVyojDtg_ERZom8GBTIxl0VNmmUwFqJn81ooWP9SzQ0haixSqlYtM5p6Nty9IxVVWkHjgveWP9ZLOrXYqfVDdlFm7fnpgmNCztF46jSVgZ-_Ws8-a3KkKXOLRPQShgSg6PBPd')"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="text-white font-bold text-lg">Tokyo</p>
+<p class="text-primary text-xs font-medium">HND • 12h 10m from LHR</p>
+</div>
+</div>
+<!-- Route Card 4 -->
+<div class="group relative h-72 rounded-2xl overflow-hidden cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Singapore Marina Bay Sands at night" style="background-image: linear-gradient(to top, rgba(15, 13, 20, 0.9), transparent), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMQO6MrD-miBlsHbXhxuy2V6HJbUsKVDCzWPmMQk7PR6QJ3PvYf9fn8OVntNCAl3kXFKqh2BYBeLzdjHyI7NF2H1fz9xw496SXjm-x5VeO_luV9jRQKZzqF6Ts8HmsU2vRSfgJ4EQoOwAomFzpQJllT6M5Qut8K1MVDexS0CsF7kNvonzmzNPUzdr0GrjKzvQ2VfniDlTgMBAAsokMzMuVnfHnLlecfA4OFBP3C9ogZZMslyl-drjKAt-1gK9OKnJl5fN0rBPqk1IQ')"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="text-white font-bold text-lg">Singapore</p>
+<p class="text-primary text-xs font-medium">SIN • 13h 05m from LHR</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Fleet Highlight -->
+<div class="bg-luxury-purple/30 rounded-3xl p-10 flex flex-col lg:flex-row items-center gap-10 border border-primary/10">
+<div class="flex-1 space-y-6">
+<div class="space-y-2">
+<h3 class="text-3xl font-black text-white">The Nocturne Series</h3>
+<p class="text-primary font-bold uppercase tracking-widest text-sm">Crafted for the Midnight sky</p>
+</div>
+<p class="text-slate-300 leading-relaxed">Our Nocturne Series jets feature adaptive star-field lighting, sound-cancelling technology optimized for low-hum night environments, and full-flat suites with 1000-thread count linens.</p>
+<div class="flex gap-8">
+<div>
+<p class="text-2xl font-bold text-white">14</p>
+<p class="text-[10px] text-slate-500 font-bold uppercase">Global Fleet</p>
+</div>
+<div class="h-10 w-[1px] bg-primary/20"></div>
+<div>
+<p class="text-2xl font-bold text-white">4</p>
+<p class="text-[10px] text-slate-500 font-bold uppercase">Cabin Tiers</p>
+</div>
+<div class="h-10 w-[1px] bg-primary/20"></div>
+<div>
+<p class="text-2xl font-bold text-white">100%</p>
+<p class="text-[10px] text-slate-500 font-bold uppercase">Privacy Rating</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<div class="aspect-video rounded-2xl overflow-hidden shadow-2xl border border-white/5" data-alt="Side profile of a sleek private jet on a dark runway with bronze runway lights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCp2rK9sYG-tHvLZGJ94hdEJwyzpRMwEoJhS8IxeyAS-AWDIUeMCbLlAfuK1PmZtju7dzf6JOH12TOkb_S4KmVsX0QJPkwyBdrXTsu36acGrtP-zyCrNsKoZgnP6oQt4pcJnJOHk79Ulp7Hds3fgweD27TJ_fa-IwPulnMqQr3cmrN0exhXY-D3s_-AKBRe4DBSfKjGOTpQTw21Tl30WvBvE0UOVvXvDYIPgnXRWDujGgT-3LhySotoRZmhAkGZo2ZWJ3fUoKo_nnWc')">
+<div class="h-full w-full bg-gradient-to-r from-background-dark/40 to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Status Bar -->
+<footer class="bg-background-dark border-t border-primary/20 px-6 py-3 flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-slate-500">
+<div class="flex gap-6">
+<span class="flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full bg-green-500"></span> System Nominal</span>
+<span class="flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full bg-primary"></span> 24/7 Concierge Online</span>
+</div>
+<div class="flex gap-6">
+<span>© 2024 Stellar Aero International</span>
+<a class="hover:text-primary transition-colors" href="#">Privacy Protocol</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Elegance</a>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#84583e", // Bronze
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1d1815",
+                        "royal-purple": "#1a0f2e", // Deep Royal Purple for the night theme
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .royal-gradient {
+            background: linear-gradient(180deg, #1a0f2e 0%, #0f081a 100%);
+        }
+    </style>
+</head>
+<body class="bg-royal-purple text-slate-100 font-display">
+<div class="relative flex h-auto min-screen w-full flex-col royal-gradient overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-6 md:px-20 py-4 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">auto_stories</span>
+</div>
+<a href="../index.html" class="hover:opacity-80 transition-opacity"><h2 class="text-slate-100 text-xl font-extrabold leading-tight tracking-tight">The Journal</h2></a>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8 items-center">
+<div class="hidden md:flex text-sm font-semibold uppercase tracking-widest text-primary/80 gap-10">
+<a class="hover:text-primary transition-colors" href="explore_tunisia.html" title="Travel Experiences">
+<span class="material-symbols-outlined text-2xl">explore</span>
+</a>
+<a class="hover:text-primary transition-colors" href="private_aviation_night_mode_1.html" title="Aviation">
+<span class="material-symbols-outlined text-2xl">flight</span>
+</a>
+<a class="hover:text-primary transition-colors" href="sanctuaries_night_mode.html" title="Luxury Estates">
+<span class="material-symbols-outlined text-2xl">villa</span>
+</a>
+<a class="hover:text-primary transition-colors" href="the_fleet_night_mode.html" title="Marine Fleet">
+<span class="material-symbols-outlined text-2xl">sailing</span>
+</a>
+<a class="hover:text-primary transition-colors" href="the_journal_night_mode.html" title="Editorial Journal">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</a>
+</div>
+<div class="flex gap-2">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">bookmarks</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/30" data-alt="User profile picture of a traveler" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANVOQyfQgCNssGZZKt9SMw-4xa86AkA6oBsGLas9xEReHsqt-9d-s3gAS6X-FbKxOb4Fjlz7T9R0TlzXcIikO1bC-M1m03LSrto30GTNUeQbpWOu0ztmO-UTkDw4SUXuj8-vgglZdJChsvPt4O-DGCbv0dThYOPH5fhYPZJshUNYFyDd8UJspul6A7rSIcKvfFzz9Ulb7YszzMH5nxNzuigBSwBDpPOHxwQb4lrmYANksQCES8YuXRpYbK1kfb0F4PjrGDU0CczC01");'></div>
+</div>
+</header>
+<main class="flex-1 flex flex-col md:flex-row">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 border-r border-primary/10 p-6 flex flex-col gap-8">
+<div class="flex flex-col gap-2">
+<p class="text-primary text-xs font-bold uppercase tracking-widest mb-2 opacity-60">Navigation</p>
+<a href="../index.html"><div class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-primary/10 text-primary/70 hover:text-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined">home</span>
+<p class="text-sm font-semibold">Home</p>
+</div></a>
+<div class="flex items-center gap-3 px-3 py-3 rounded-xl bg-primary text-slate-100 shadow-lg shadow-primary/20 cursor-pointer">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-sm font-semibold">Journeys</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-primary/10 text-primary/70 hover:text-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined">map</span>
+<p class="text-sm font-semibold">Live Map</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-primary/10 text-primary/70 hover:text-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined">nights_stay</span>
+<p class="text-sm font-semibold">Night Mode</p>
+</div>
+</div>
+<div class="mt-auto p-4 bg-primary/5 rounded-2xl border border-primary/10">
+<p class="text-primary text-xs font-bold uppercase mb-2">Current Trip</p>
+<p class="text-slate-100 text-sm font-medium mb-4">Tunisian Nights: Sahara Crossing</p>
+<div class="w-full bg-primary/20 h-1.5 rounded-full">
+<div class="bg-primary h-1.5 rounded-full w-2/3 shadow-[0_0_8px_rgba(132,88,62,0.6)]"></div>
+</div>
+</div>
+</aside>
+<!-- Content Area -->
+<div class="flex-1 flex flex-col">
+<!-- Hero Section -->
+<section class="relative h-[500px] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Ancient Tunisian city architecture illuminated at night by warm lanterns" style='background-image: linear-gradient(to bottom, rgba(26, 15, 46, 0.2), #1a0f2e), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8WwXzijFLotDtBCV0_Ot7Ins5QO69RBFXeQRVRmpwXMt5aUDBaaGI-HWjCMqSR9zHsWS6OW_1iRO9NJSnzuTWGEPB_pbP6Ic1YW-bOBxPjXg95aQxPj_uBklJQy4KruiHyqNZutLgq3PwNAVwCdYx3cPIX6uVMNEFN5D_D-HKMkTFL8VQvMXCAuMVkT0OPwobfJQAEovn5LYeZ1MGfN5iemdfutyNAKq55-xYb7wU0bpij95LQvTHIarh4sqdTuGIK0XU46LcxLFk");'>
+</div>
+<div class="absolute bottom-0 left-0 p-8 md:p-16 flex flex-col gap-4 max-w-3xl">
+<div class="flex items-center gap-2 text-primary">
+<span class="text-sm font-bold tracking-[0.3em] uppercase">Featured Journey</span>
+<div class="h-px w-12 bg-primary"></div>
+</div>
+<h1 class="text-4xl md:text-6xl font-black text-slate-100 leading-tight">Tunisian Nights:<br/><span class="text-primary">A Journey Through Time</span></h1>
+<p class="text-slate-300 text-lg max-w-xl font-light leading-relaxed">
+                                Experience the mystical allure of the Sahara and the ancient medinas as they transform under the bronze moonlight.
+                            </p>
+<div class="flex gap-4 mt-4">
+<button class="bg-primary hover:bg-primary/80 text-slate-100 px-8 py-3 rounded-full font-bold transition-all flex items-center gap-2">
+                                    Start Exploring <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-white/5 border border-white/10 hover:bg-white/10 text-slate-100 px-8 py-3 rounded-full font-bold transition-all">
+                                    View Itinerary
+                                </button>
+</div>
+</div>
+</section>
+<!-- Breadcrumbs & Stats -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-8 border-b border-primary/10 bg-royal-purple/50">
+<div class="flex items-center gap-2 text-sm font-medium">
+<a class="text-primary hover:underline" href="#">Journeys</a>
+<span class="material-symbols-outlined text-primary text-xs">chevron_right</span>
+<span class="text-slate-400">Africa</span>
+<span class="material-symbols-outlined text-primary text-xs">chevron_right</span>
+<span class="text-slate-100">Tunisia</span>
+</div>
+<div class="flex gap-8">
+<div class="text-center">
+<p class="text-xs text-primary font-bold uppercase">Duration</p>
+<p class="text-slate-100 font-bold">12 Days</p>
+</div>
+<div class="text-center">
+<p class="text-xs text-primary font-bold uppercase">Distance</p>
+<p class="text-slate-100 font-bold">840 km</p>
+</div>
+<div class="text-center">
+<p class="text-xs text-primary font-bold uppercase">Next Stop</p>
+<p class="text-slate-100 font-bold">Douz</p>
+</div>
+</div>
+</div>
+<!-- Grid Layout for Itineraries -->
+<section class="p-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-4 bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="relative h-48 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Sahara desert camp at night with a roaring campfire and stars" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCvnSFmBju_8k6yRz5MyaAI9wz1kethc94sIanJC4rqjWieu_VG--je-bFNrxBYifSK7Z0Gn2ss_Ge7TiBkvjra43MeRG_T0Dkyjobvd9oL0-trUuASNe3eTmgvgF0w2vpxy5vNIk9EhYJmaxHV8xSScaQB2FF7jthUOwyV9iV7XBUPmveBnc_GWNNfa5_g1QVhXPkmoAI7u1bWQdunHQoqBW9UltOXQyhIkZJjN5_RoVa1Wgj-UK9KdNm5yUpcZuKPyJdm_2XYVhe");'></div>
+<div class="absolute top-4 left-4 bg-primary text-slate-100 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Day 04</div>
+</div>
+<div class="p-6 flex flex-col gap-2">
+<h3 class="text-xl font-bold text-slate-100 group-hover:text-primary transition-colors">Sahara Stargazing</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Sleep under the celestial dome in a traditional Berber camp, warmed by the amber glow of the fire.</p>
+<div class="flex items-center gap-4 mt-4 text-xs font-bold text-primary">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 10 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> Grand Erg Oriental</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-4 bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="relative h-48 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Blue and white architecture of Sidi Bou Said under moonlight" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9C2t1ht0Dq13Y0YgQJwlukedHsKFsk9eff51aZMFm8IQyhjsJSNRN8ekN97Nr-NAbIsvEYBrLTmRCddq5JX9E_8j4Jw0FXoBRQs2LWRa7FsdZboa8LiW6HFdDOCcw5RV9M8S_gaDzNbu3ZmR4bIasC_J9l2uM0qzj7cSdYNt7Jnysdo7Ur19kRQYoKGNOffO_WMEkRmO5ep-H25ql76RXshVmNC3TFKiPmMWdjNc8qdjRpr21Ml6c4NuINQHAEUzO_nGWLyyH1GXY");'></div>
+<div class="absolute top-4 left-4 bg-primary text-slate-100 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Day 01</div>
+</div>
+<div class="p-6 flex flex-col gap-2">
+<h3 class="text-xl font-bold text-slate-100 group-hover:text-primary transition-colors">Sidi Bou Said Nights</h3>
+<p class="text-slate-400 text-sm leading-relaxed">The famous blue-and-white village takes on a ghostly, romantic charm as the Mediterranean moon rises.</p>
+<div class="flex items-center gap-4 mt-4 text-xs font-bold text-primary">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 8 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> Tunis</span>
+</div>
+</div>
+</div>
+<!-- Map Placeholder / Featured Section -->
+<div class="md:col-span-2 lg:col-span-1 bg-primary/20 rounded-2xl p-8 border border-primary/30 flex flex-col justify-center items-center text-center gap-4 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none" data-alt="Stylized map of Tunisia showing travel route" data-location="Tunisia" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkiXcZ1NrK9-KXl1-IbHM3PS3vekTw4vBMdTCT_P0PfH15zIXuP8C1d001cnjSKPV5C0tq3s35zwQXpuRDGhijr6Mb-oNqcVnlpaB0cN8OAIPcDdLBVRrDwN1pkOSwjGPm-_VnAqG3qicLd35dEneAtibqlrQ1jvgQI-aZtbACqoUU3qUDMchk-rShMVHMTLbAH5eMRfWnyV3ZHSGe_ryz-PBa9qfwHoMW2rXHchAX7Md8hmM3PZ-MzjJUZc5JJh_ra3QIEZVNRoCn"); background-size: cover;'></div>
+<span class="material-symbols-outlined text-5xl text-primary">map</span>
+<h3 class="text-2xl font-bold text-slate-100">Live Night Map</h3>
+<p class="text-slate-300 text-sm">Track your journey through the Tunisian landscape in real-time with our night-optimized cartography.</p>
+<button class="mt-4 bg-primary text-slate-100 px-6 py-2 rounded-lg font-bold hover:shadow-[0_0_15px_rgba(132,88,62,0.5)] transition-all">
+                                Open Map
+                            </button>
+</div>
+</section>
+<!-- Editorial Content -->
+<section class="p-8 md:p-16 max-w-4xl mx-auto">
+<div class="flex flex-col gap-8">
+<h2 class="text-3xl font-black text-slate-100 italic border-l-4 border-primary pl-6">"The desert doesn't change by day, but by night, it becomes a mirror of the soul."</h2>
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="flex-1 text-slate-400 leading-relaxed text-lg space-y-6">
+<p>As the sun dips below the horizon in Tozeur, the city doesn't sleep. Instead, it awakens with a different energy. The narrow streets of the old town, Ouled el-Hadef, become a labyrinth of shadow and bronze light, where the intricate brickwork patterns seem to dance in the torchlight.</p>
+<p>Our journey takes us from the bustling night markets of Tunis to the absolute silence of the deep Sahara. It is in this silence that you truly hear the heartbeat of Tunisia—the whispers of ancient Carthaginian ghosts and the songs of nomadic caravans from centuries past.</p>
+</div>
+<div class="w-full md:w-64 flex flex-col gap-4">
+<div class="aspect-square bg-cover bg-center rounded-2xl border-4 border-primary/20" data-alt="Close up of Tunisian lanterns glowing with warm bronze light" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuJVtbg3ouvJGyYHYmLPo6P2JXnV9nKBI4wnh5lNO-gchT4R-FwJIh8_QXeh7kqLelr7uji6CXNuY8Q8bD0HQpD3AAIRDOMtKSCprkWmNamPj2nhzZ0ZFxsLT6PPr273d5APeL1C9P-SvzMzRCAvHy54omHNKn6z3NK2ozTFh0A_mAtq5BHeSVhaERSB81LDyo2cTLYYfqmp20GubaJoTQWleveWg19xceyNAZbMaAGQwfx5pEs5uHuPBzgLC23-CN-iiX2EaB0X5K");'></div>
+<p class="text-[10px] text-primary font-bold uppercase tracking-widest text-center">Lantern Crafts of Kairouan</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-primary/10 p-10 bg-black/30 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">auto_stories</span>
+<span class="text-slate-100 font-bold tracking-tight">The Journal</span>
+</div>
+<div class="flex gap-8 text-slate-400 text-sm font-medium">
+<a class="hover:text-primary" href="#">About</a>
+<a class="hover:text-primary" href="inquiry_night_mode.html">Contact</a>
+<a class="hover:text-primary" href="#">Privacy</a>
+<a class="hover:text-primary" href="#">Terms</a>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary/60 hover:text-primary cursor-pointer">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary/60 hover:text-primary cursor-pointer">photo_camera</span>
+<span class="material-symbols-outlined text-primary/60 hover:text-primary cursor-pointer">share</span>
+</div>
+</div>
+<p class="text-center text-slate-600 text-xs mt-10">© 2024 The Journal Editorial. All rights reserved under the Tunisian Moon.</p>
+</footer>
+</div>
+</div>
+</body></html>

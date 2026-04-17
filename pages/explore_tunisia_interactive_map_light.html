@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface-variant": "#51443e",
+              "on-secondary-fixed": "#241a03",
+              "secondary-container": "#f4e0b8",
+              "on-error-container": "#410002",
+              "on-error": "#ffffff",
+              "surface-bright": "#fff8f6",
+              "secondary-fixed-dim": "#d7c59e",
+              "surface-container-high": "#f0e7e3",
+              "on-secondary": "#241a03",
+              "surface-dim": "#e9e1dc",
+              "primary-fixed": "#ffdbc9",
+              "background": "#fdf8f6",
+              "tertiary": "#6a5d7b",
+              "on-secondary-fixed-variant": "#524528",
+              "tertiary-container": "#eddcff",
+              "outline-variant": "#d5c3ba",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#d0c0e3",
+              "inverse-primary": "#f3ba9a",
+              "on-primary-fixed-variant": "#653d25",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#4d425e",
+              "surface": "#fdf8f6",
+              "primary": "#84583e",
+              "error-container": "#ffdad6",
+              "on-surface": "#221f1c",
+              "on-primary-container": "#311302",
+              "secondary-fixed": "#f4e0b8",
+              "secondary": "#6d5e3f",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#311302",
+              "on-tertiary-container": "#211630",
+              "on-secondary-container": "#241a03",
+              "error": "#ba1a1a",
+              "inverse-on-surface": "#fdf0e9",
+              "surface-tint": "#84583e",
+              "surface-container-highest": "#e9e1dc",
+              "inverse-surface": "#383431",
+              "on-tertiary-fixed": "#211630",
+              "surface-variant": "#f1dfd6",
+              "surface-container": "#f7ede9",
+              "primary-fixed-dim": "#f3ba9a",
+              "primary-container": "#ffd6c1",
+              "outline": "#83746e",
+              "tertiary-fixed": "#eddcff",
+              "gold": "#c5a059",
+              "bronze": "#84583e"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "1.5rem"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24
+    }
+.map-container {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBv_H4HrV1Ura2TVwYT7KJFxQOxkro2TklcbEaOsafk1jqMI146ozz0J1k5BBqNwxmecjIOSM2iXA0Oczxb3yCzVHxFbgygc3H47gmzVswdiGCmbMPaDW6464--pRFVenu0QkvxRrV-lO8mgkfWlf0aKWhcwyZoXgon4Mw5Q6XoW8l1bDftdPxSzoi4q4lUCuvpIa4qtIrh8J026HM98NhTWHWzGEo6y2ujJP49kYD_rkROtQDjfEyTzSMHJtXmcdffV0wCF1_7cIio);
+    /* High fidelity Mapbox-style placeholder representing the region's topography */
+    background-size: cover;
+    background-position: center;
+    /* Applying a sophisticated light-mode map filter: muted, warm, high-end feel */
+    filter: contrast(1.05) saturate(0.8) brightness(1.02) sepia(0.05)
+    }
+/* Specific overlay to simulate the clean "Mapbox Light" UI look over the imagery */
+.map-overlay {
+    background: radial-gradient(circle at center, transparent 0%, rgba(253, 248, 246, 0.2) 100%);
+    pointer-events: none
+    }
+.pin-shadow {
+    filter: drop-shadow(0 10px 15px rgba(132, 88, 62, 0.25))
+    }
+.glass-panel {
+    backdrop-filter: blur(24px);
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 8px 32px 0 rgba(132, 88, 62, 0.12)
+    }
+.luxury-gradient {
+    background: linear-gradient(135deg, #c5a059 0%, #84583e 100%)
+    }
+/* Custom map mask for high fidelity feel */
+.map-topography {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='noiseFilter' opacity='0.03'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container overflow-hidden h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-[60] bg-white/60 backdrop-blur-xl border-b border-outline-variant/30">
+<nav class="flex justify-between items-center w-full px-12 py-5 max-w-[1920px] mx-auto">
+<a href="../index.html" class="no-underline"><a href="../index.html" class="hover:opacity-80 transition-opacity"><div class="font-['Newsreader'] text-2xl font-bold text-bronze tracking-tighter">DD Adventure</div></a></a>
+<div class="hidden md:flex items-center gap-10 font-['Newsreader'] italic tracking-wide text-lg">
+<a class="text-on-surface/70 hover:text-bronze transition-all duration-500" href="explore_tunisia.html">Travel experiences</a>
+<a class="text-on-surface/70 hover:text-bronze transition-all duration-500" href="private_aviation_luminous_luxury.html">Aviation</a>
+<a class="text-on-surface/70 hover:text-bronze transition-all duration-500" href="sanctuaries_stays_luminous_luxury.html">Luxury Estates</a>
+<a class="text-on-surface/70 hover:text-bronze transition-all duration-500" href="the_elite_fleet_luminous_luxury.html">Marine Fleet</a>
+<a class="text-bronze border-b border-gold pb-1" href="the_journal_luminous_luxury.html">Journal</a>
+</div>
+<button class="px-8 py-2 luxury-gradient text-white font-bold rounded-full transition-transform active:scale-95 uppercase tracking-widest text-xs shadow-lg shadow-bronze/20">
+                Inquire
+            </button>
+</nav>
+</header>
+<!-- Main Canvas: Interactive Map -->
+<main class="relative flex-grow w-full overflow-hidden mt-[84px] bg-[#fdfaf8]">
+<!-- Map Visualization -->
+<div class="absolute inset-0 map-container">
+<div class="absolute inset-0 map-overlay"></div>
+<div class="absolute inset-0 map-topography pointer-events-none"></div>
+<!-- Primary Landmark Pin: Carthage -->
+<div class="absolute top-[28%] left-[54%] -translate-x-1/2 -translate-y-1/2 group cursor-pointer z-20">
+<div class="relative flex flex-col items-center">
+<div class="w-16 h-16 bg-white flex items-center justify-center rounded-full pin-shadow border-4 border-gold transition-all duration-500 group-hover:scale-110 group-hover:border-bronze">
+<span class="material-symbols-outlined text-bronze text-3xl" style="font-variation-settings: 'FILL' 1;">castle</span>
+</div>
+<div class="mt-4 glass-panel px-6 py-2.5 rounded-full border border-outline-variant transition-all group-hover:bg-bronze group-hover:text-white group-hover:border-bronze">
+<span class="font-headline italic text-xl tracking-tight">Carthage Ruins</span>
+</div>
+</div>
+</div>
+<!-- Primary Landmark Pin: El Jem -->
+<div class="absolute top-[62%] left-[51%] -translate-x-1/2 -translate-y-1/2 group cursor-pointer z-20">
+<div class="relative flex flex-col items-center">
+<div class="w-16 h-16 bg-white flex items-center justify-center rounded-full pin-shadow border-4 border-gold transition-all duration-500 group-hover:scale-110 group-hover:border-bronze">
+<span class="material-symbols-outlined text-bronze text-3xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<div class="mt-4 glass-panel px-6 py-2.5 rounded-full border border-outline-variant transition-all group-hover:bg-bronze group-hover:text-white group-hover:border-bronze">
+<span class="font-headline italic text-xl tracking-tight">Amphitheatre of El Jem</span>
+</div>
+</div>
+</div>
+<!-- Secondary Pins: Layer Visibility -->
+<!-- Boutique Stay -->
+<div class="absolute top-[34%] left-[44%] group cursor-pointer z-10">
+<div class="w-11 h-11 bg-white flex items-center justify-center rounded-full border-2 border-gold pin-shadow transition-transform group-hover:scale-110 group-hover:bg-gold">
+<span class="material-symbols-outlined text-gold group-hover:text-white text-xl" style="font-variation-settings: 'FILL' 1;">bed</span>
+</div>
+</div>
+<!-- Gastronomy -->
+<div class="absolute top-[24%] left-[57%] group cursor-pointer z-10">
+<div class="w-11 h-11 bg-white flex items-center justify-center rounded-full border-2 border-gold pin-shadow transition-transform group-hover:scale-110 group-hover:bg-gold">
+<span class="material-symbols-outlined text-gold group-hover:text-white text-xl" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+<!-- Marine Fleet -->
+<div class="absolute top-[78%] left-[42%] group cursor-pointer z-10">
+<div class="w-11 h-11 bg-white flex items-center justify-center rounded-full border-2 border-gold pin-shadow transition-transform group-hover:scale-110 group-hover:bg-gold">
+<span class="material-symbols-outlined text-gold group-hover:text-white text-xl" style="font-variation-settings: 'FILL' 1;">sailing</span>
+</div>
+</div>
+<!-- Experience -->
+<div class="absolute top-[50%] left-[58%] group cursor-pointer z-10">
+<div class="w-11 h-11 bg-white flex items-center justify-center rounded-full border-2 border-gold pin-shadow transition-transform group-hover:scale-110 group-hover:bg-gold">
+<span class="material-symbols-outlined text-gold group-hover:text-white text-xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+</div>
+</div>
+<!-- Floating UI: Exploration Controls -->
+<div class="absolute top-10 left-20 flex flex-col gap-6 w-80 z-40">
+<div class="glass-panel p-8 rounded-[2rem] border border-outline-variant/40">
+<h1 class="font-headline text-4xl italic text-bronze leading-none mb-2">Explore</h1>
+<h2 class="font-headline text-5xl font-bold tracking-tighter text-on-surface mb-6">Tunisia</h2>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed mb-8">
+                    A curated odyssey through the Mediterranean's most storied landscapes. From Punic ruins to lunar desert escapes.
+                </p>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-between p-4 bg-primary-container/20 hover:bg-white rounded-xl transition-all group border border-gold/20 hover:border-gold">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-bronze" data-icon="explore">explore</span>
+<span class="font-label font-bold uppercase tracking-widest text-[10px]">Primary Landmarks</span>
+</div>
+<div class="w-2 h-2 rounded-full bg-bronze"></div>
+</button>
+<button class="w-full flex items-center justify-between p-4 bg-white/40 hover:bg-white rounded-xl transition-all group border border-transparent hover:border-gold">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-gold" data-icon="hotel">hotel</span>
+<span class="font-label font-bold uppercase tracking-widest text-[10px]">Boutique Stays</span>
+</div>
+<div class="w-2 h-2 rounded-full bg-gold/30"></div>
+</button>
+<button class="w-full flex items-center justify-between p-4 bg-white/40 hover:bg-white rounded-xl transition-all group border border-transparent hover:border-gold">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-gold" data-icon="restaurant">restaurant</span>
+<span class="font-label font-bold uppercase tracking-widest text-[10px]">Gastronomy</span>
+</div>
+<div class="w-2 h-2 rounded-full bg-gold/30"></div>
+</button>
+</div>
+</div>
+</div>
+<!-- Active Context Card -->
+<div class="absolute bottom-12 right-12 w-[440px] z-40">
+<div class="glass-panel p-2 rounded-[2.5rem] overflow-hidden border border-outline-variant/40">
+<div class="relative h-64 overflow-hidden rounded-[2rem]">
+<img alt="Carthage ruins at sunset" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlGZFyyVLSq0TA50AaLIw25OSHI2cemNx--N8ECL8vHRhZrJNEt_f_tcnSBPA0MvTNZskemnjZUgo4HGRRR3klgfSZi3ajYrTCl8mLnYZzu9pr2FY2QES9bo5vQUA_uzVtk1f6qvS7EOq6vp_KpNjvEEGCQ6oBRkGneypEqQuPKi3iHXoPE-JFBxaQvLJ_p0GoSKDmlTkEPP8Q1QTR_wOs7VGEoSP_IffvPTw-fUBEPwIqQeQTvwcY-ea4rryF-gZG63jpEeOf0PWv"/>
+<div class="absolute top-6 left-6 luxury-gradient text-white px-5 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest shadow-lg">Landmark</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-3xl font-bold tracking-tight text-bronze">The Antonine Baths</h3>
+<span class="font-label text-gold text-[10px] font-bold tracking-[0.2em] uppercase italic bg-gold/5 px-2 py-1 rounded">UNESCO Site</span>
+</div>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-8">
+                        Once the largest thermae built on African soil, these ruins stand as a testament to the grand scale of the Roman Empire.
+                    </p>
+<div class="flex gap-4">
+<button class="flex-grow py-4 luxury-gradient text-white font-bold text-[10px] uppercase tracking-[0.2em] rounded-2xl shadow-lg shadow-bronze/10 hover:opacity-90 transition-opacity">
+                            Book Experience
+                        </button>
+<button class="px-6 py-4 border border-outline-variant rounded-2xl hover:bg-surface-container transition-colors group">
+<span class="material-symbols-outlined text-bronze group-hover:scale-110 transition-transform" data-icon="bookmark">bookmark</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Zoom Controls -->
+<div class="absolute bottom-12 left-24 flex flex-col gap-3 z-40">
+<button class="w-14 h-14 glass-panel flex items-center justify-center rounded-2xl border border-outline-variant hover:border-bronze hover:text-bronze transition-all shadow-lg">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+<button class="w-14 h-14 glass-panel flex items-center justify-center rounded-2xl border border-outline-variant hover:border-bronze hover:text-bronze transition-all shadow-lg">
+<span class="material-symbols-outlined text-2xl" data-icon="remove">remove</span>
+</button>
+</div>
+</main>
+<!-- Side Navigation: Quiet Luxury Icon-Only Style -->
+<aside class="fixed left-6 top-1/2 -translate-y-1/2 flex flex-col gap-8 p-6 glass-panel rounded-full border border-outline-variant/30 z-[60]">
+<a class="p-2 text-bronze transition-all hover:scale-110 group relative" href="#">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="absolute left-16 bg-bronze text-white text-[10px] px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap uppercase tracking-widest font-bold pointer-events-none shadow-xl">Home</span>
+</a>
+<a class="p-2 text-on-surface/30 transition-all hover:text-bronze hover:scale-110 group relative" href="explore_tunisia.html">
+<span class="material-symbols-outlined text-3xl">map</span>
+<span class="absolute left-16 bg-bronze text-white text-[10px] px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap uppercase tracking-widest font-bold pointer-events-none shadow-xl">Explore</span>
+</a>
+<a class="p-2 text-on-surface/30 transition-all hover:text-bronze hover:scale-110 group relative" href="#">
+<span class="material-symbols-outlined text-3xl">photo_camera</span>
+<span class="absolute left-16 bg-bronze text-white text-[10px] px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap uppercase tracking-widest font-bold pointer-events-none shadow-xl">Gallery</span>
+</a>
+<a class="p-2 text-on-surface/30 transition-all hover:text-bronze hover:scale-110 group relative" href="#">
+<span class="material-symbols-outlined text-3xl">person</span>
+<span class="absolute left-16 bg-bronze text-white text-[10px] px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap uppercase tracking-widest font-bold pointer-events-none shadow-xl">Profile</span>
+</a>
+</aside>
+<!-- Floating Action Button -->
+<button class="fixed bottom-12 left-1/2 -translate-x-1/2 flex items-center gap-4 px-10 py-5 luxury-gradient text-white rounded-full shadow-2xl shadow-bronze/40 transition-all hover:scale-105 active:scale-95 group z-[60]">
+<span class="material-symbols-outlined text-2xl" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label font-extrabold uppercase tracking-[0.25em] text-[10px]">Guided Tour AI</span>
+</button>
+</body></html>

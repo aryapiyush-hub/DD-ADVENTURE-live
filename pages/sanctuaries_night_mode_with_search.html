@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#84583e", // Bronze
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1d1815", // Adjusted for the requested palette
+                        "deep-purple": "#1a1625", // The requested Deep Royal Purple base
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-deep-purple text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header / TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 px-6 md:px-20 py-4 bg-deep-purple/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl">nights_stay</span>
+<a href="../index.html" class="hover:opacity-80 transition-opacity"><h2 class="text-slate-100 text-xl font-extrabold leading-tight tracking-tight uppercase">Sanctuaries <span class="text-primary">&amp;</span> Stays</h2></a>
+</div>
+<nav class="hidden md:flex items-center gap-12"><a class="text-slate-300 hover:text-primary transition-colors flex items-center justify-center" href="explore_tunisia.html" title="Travel Experiences">
+<span class="material-symbols-outlined text-2xl font-light">explore</span>
+</a>
+<a class="text-slate-300 hover:text-primary transition-colors flex items-center justify-center" href="private_aviation_night_mode_1.html" title="Aviation">
+<span class="material-symbols-outlined text-2xl font-light">flight</span>
+</a>
+<a class="text-slate-300 hover:text-primary transition-colors flex items-center justify-center" href="sanctuaries_night_mode.html" title="Luxury Estates">
+<span class="material-symbols-outlined text-2xl font-light">home_work</span>
+</a>
+<a class="text-slate-300 hover:text-primary transition-colors flex items-center justify-center" href="the_fleet_night_mode.html" title="Marine Fleet">
+<span class="material-symbols-outlined text-2xl font-light">sailing</span>
+</a>
+<a class="text-slate-300 hover:text-primary transition-colors flex items-center justify-center" href="the_journal_night_mode.html" title="Editorial Journal">
+<span class="material-symbols-outlined text-2xl font-light">menu_book</span>
+</a></nav>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">light_mode</span>
+</button>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary" data-alt="User profile picture of a person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7t_bCh-D4WeZ8qgfc8WOIB-9psr0qF5H09VpUp5A60NYdXJIXT5qjZ3PVzkE3BSPjIdhVd20OzgvqX0BDyTiimSzWTiS181JHhq4e_6PHXtqor1w5KPNbfqzAYuxszuES3cOUK1yloYkQjJtl7QyO7olXZfZz2PrXckKFhSwzZSPybN0_VPqwdeIRdLfib_J9AaXQ_qOhJIj7S1Q_F3Vy3GnHn4OgA_SN4sRWHoKYyQiCZeaTu30T8wt6UgfZS0v7G-795r5mI-mx");'></div>
+</div>
+</header>
+<main class="flex-1 max-w-[1400px] mx-auto w-full px-6 py-8">
+<!-- Hero Section: Magazine Style -->
+<section class="@container mb-12">
+<div class="grid grid-cols-1 @[1024px]:grid-cols-3 gap-6">
+<div class="@[1024px]:col-span-2 relative group overflow-hidden rounded-xl h-[500px]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Luxury villa with ambient interior lighting at dusk reflecting in a pool" style='background-image: linear-gradient(to top, rgba(26, 22, 37, 0.9) 0%, rgba(26, 22, 37, 0.2) 50%, rgba(26, 22, 37, 0.1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBlpmiuW1y_hLlfnoNtKPAESe_F3S5Z04gqk_So3ehT32fg4-VZneeGsrJLZ_WkKbdj884Qx4C_5dZonT8bzXGLLIIiDXSTPCn7wOYfqB-7x60IR_W3027XAH3zGwQFAgbL4s6lvA3mtCMMDlKgP0mfAuNNwsjzyHMDPGFLEjNuSFcNUuxU37uiCGzFrk0Q3UrgEgOz0vTlcoyDXreQ5H9qaawLJhnscLZbpUDbwJATzs1dk7k6b1dIn8JPMI9TqTCnQctTV9y0PP2_");'></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="inline-block px-3 py-1 bg-primary text-white text-[10px] font-bold tracking-widest uppercase mb-4 rounded-sm">Featured Sanctuary</span>
+<h1 class="text-white text-4xl md:text-5xl font-extrabold leading-tight mb-4 tracking-tighter">Nocturnal Elegance: <br/>The Obsidian Estate</h1>
+<p class="text-slate-300 max-w-md mb-6 text-sm leading-relaxed">Experience the serenity of the night in our newest curated villa, featuring bioluminescent gardens and starlit pools.</p>
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-bold text-sm transition-all flex items-center gap-2">
+                                    Reserve Experience <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="relative h-1/2 rounded-xl overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Cozy boutique hotel room with warm amber lamps and moonlit window" style='background-image: linear-gradient(to top, rgba(26, 22, 37, 0.8), transparent), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAcmZ5E6ziVPwclVPGSM5bjliHK8iqretEfJuR5u5hoRq-gwQius_SGbeQ5f2ECCIRxRNUAk0yHBVPfLZS6ACIcXwYdJCdskviVss4uowySwvdrik7TN3G2r35dIGEkdSx1t9C53O0-k34BetlEI3479LUmNxE5NUI-hgJwouhsHtX6d42taK1Vfh6iIzpI3GawZ0uyFqIX0GTLzY5WCSovDcIH-6jOwj_HQhQtVGbKxvYBkLVTX8Pk8mmB9sCFa7ezVx_zsYOsWp5H");'></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white text-xl font-bold">Moonlit Guest Houses</h3>
+<p class="text-primary text-sm font-medium">12 New Destinations</p>
+</div>
+</div>
+<div class="relative h-1/2 rounded-xl overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern apartment balcony with city lights in the background at night" style='background-image: linear-gradient(to top, rgba(26, 22, 37, 0.8), transparent), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjUZ0OMceaegQqmodAtymPJGyXDf5RYAOVywgFI42h2k6La01gRp1LPE0n_4WYoA-45FfJowAAYqPRXGV7StQ6ap3bk6pTm-tYJRbkPQTPVesLN0tsO82r16ckyB0fW0AsudBiXeYD2TkfTFM1uhSgqj88aq26vSOmqRgsaSGUq6APK5GGlKGYOPpub5mqqAmNsthCJEDwVDp_D_P4t9PJf0u-r2uGAgG5rad-Iajta1Lo-AocfBS_vRmsOju3grBwkxizyn5xyUc6");'></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white text-xl font-bold">Urban Escapes</h3>
+<p class="text-primary text-sm font-medium">Top Rated Stays</p>
+</div>
+</div>
+</div>
+</div><div class="mt-12 flex justify-center w-full">
+<div class="w-full max-w-5xl flex flex-col md:flex-row items-center bg-background-dark/40 backdrop-blur-xl rounded-2xl p-1.5 border border-primary/20 shadow-2xl">
+<div class="flex-[1.5] w-full flex items-center px-6 py-3 md:py-2 gap-4 border-b md:border-b-0 md:border-r border-white/10">
+<span class="material-symbols-outlined text-primary text-2xl">search</span>
+<div class="flex flex-col flex-1">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Destination</span>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-sm font-semibold text-white placeholder:text-slate-500" placeholder="Where do you seek peace?" type="text"/>
+</div>
+</div>
+<div class="flex-1 w-full flex items-center px-6 py-3 md:py-2 gap-4 border-b md:border-b-0 md:border-r border-white/10">
+<span class="material-symbols-outlined text-primary text-2xl">calendar_today</span>
+<div class="flex flex-col flex-1">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Check-in</span>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-sm font-semibold text-white placeholder:text-slate-500" placeholder="Add dates" type="text"/>
+</div>
+</div>
+<div class="flex-1 w-full flex items-center px-6 py-3 md:py-2 gap-4">
+<span class="material-symbols-outlined text-primary text-2xl">group</span>
+<div class="flex flex-col flex-1">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Guests</span>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-sm font-semibold text-white placeholder:text-slate-500" placeholder="Add guests" type="text"/>
+</div>
+</div>
+<button class="w-full md:w-auto bg-primary text-white px-10 py-4 rounded-xl flex items-center justify-center hover:brightness-110 transition-all font-bold tracking-widest text-xs">
+            EXPLORE
+        </button>
+</div>
+</div>
+</section>
+<!-- Navigation Tabs -->
+<div class="flex flex-wrap border-b border-primary/20 mb-10 gap-8 overflow-x-auto no-scrollbar">
+<button class="border-b-2 border-primary text-primary pb-4 font-bold text-sm tracking-wide whitespace-nowrap">ALL STAYS</button>
+<button class="border-b-2 border-transparent text-slate-400 hover:text-slate-100 pb-4 font-bold text-sm tracking-wide transition-colors whitespace-nowrap uppercase">Private Villas</button>
+<button class="border-b-2 border-transparent text-slate-400 hover:text-slate-100 pb-4 font-bold text-sm tracking-wide transition-colors whitespace-nowrap uppercase">Boutique Guest Houses</button>
+<button class="border-b-2 border-transparent text-slate-400 hover:text-slate-100 pb-4 font-bold text-sm tracking-wide transition-colors whitespace-nowrap uppercase">Forest Cabins</button>
+<button class="border-b-2 border-transparent text-slate-400 hover:text-slate-100 pb-4 font-bold text-sm tracking-wide transition-colors whitespace-nowrap uppercase">Coastal Retreats</button>
+</div>
+<!-- Featured Stays Grid -->
+<section>
+<div class="flex items-end justify-between mb-8">
+<div>
+<h2 class="text-slate-100 text-3xl font-bold tracking-tight">Featured Moonlit Stays</h2>
+<p class="text-slate-400 text-sm mt-1">Curated selection for the night owls and star seekers.</p>
+</div>
+<button class="text-primary font-bold text-sm flex items-center gap-1 hover:underline">
+                            View all <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<div class="absolute top-3 right-3 z-10 p-2 bg-background-dark/40 backdrop-blur-md rounded-full text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Beach house at night with glowing porch lights under a starry sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAk0Jqj8im5a5Zz2NzOkMQiDunopKcoOU8JcFZ-uVmgBVGjqRtxV1Tri52wP8ERX99hKx4mGMBxpmlgdT0tZq7OULgFxsTB2npj7PhGEo6sFVSyoFxTYqVMP9pRRx1X2GoapN28E6yH3Tq9syxxI9leWOUS48JVuSsED76Gnie1jsgrQJWiH81J659YhAsSCcvUS9cR7lYVBa9PBUTiPk-Qmv2Zb9Us0EnBkDx1gZ-tUhBBJszDGpBZpa7a1iZDbfILn_S-FjLQeHW0");'></div>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="text-slate-100 font-bold text-lg group-hover:text-primary transition-colors">Azure Bay Retreat</h4>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-xs">star</span>
+<span class="text-xs font-bold text-slate-300">4.9</span>
+</div>
+</div>
+<p class="text-slate-400 text-sm mb-2">Mykonos, Greece</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-lg">$1,250</span>
+<span class="text-slate-500 text-xs uppercase font-bold tracking-widest">/ Night</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<div class="absolute top-3 right-3 z-10 p-2 bg-background-dark/40 backdrop-blur-md rounded-full text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Cozy a-frame cabin in a snowy forest at night with warm lights inside" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCs0i8CvBcweEyvgfIJROSqiOO635RavvX9xAU8yZempQKWcHFrZ2OI9kfvMRKkjFXZTX1oIxJ9m9KGzi-RenmBpxqmN_OYKz7L2Z_Q4Nx-5mGdH_pXL1IIcye7zW-78QkbDlrUaCLAWgPZdUomeHz-k-8ene2b95K6Rf6p2yoLYHzXwE2BR80LhKJCSVsiwVGH8cyL3NY-JFWPK9VUnuUww9hOJOdPUU0QmB5Q2pcMjski-HxRZNhLedzY25V0jkxm9LaAfDUXirq4");'></div>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="text-slate-100 font-bold text-lg group-hover:text-primary transition-colors">The Aurora Cabin</h4>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-xs">star</span>
+<span class="text-xs font-bold text-slate-300">5.0</span>
+</div>
+</div>
+<p class="text-slate-400 text-sm mb-2">Lofoten, Norway</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-lg">$890</span>
+<span class="text-slate-500 text-xs uppercase font-bold tracking-widest">/ Night</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<div class="absolute top-3 right-3 z-10 p-2 bg-background-dark/40 backdrop-blur-md rounded-full text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Mountain chalet with large windows overlooking a twilight valley" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6Isutg-EV0RPWyG0CEdDiY70vtyetLR5LBxLZFtUZyCBmY-Xh7ii4JHp8Ndm-nOi5wUu3SWgRtW652XcUKBoOemVy84jmMLwE42ATsT_Yusw8DeylNYa38QAtyHpg3-mvT6O_bSDO448xucSrkn9hd9rznv5QDSYGRgKLeUQ76BI5biQNVYnr0kF8N4R6KO0JamgxegVHVJbbHxFMvKRE2jt0itXYXlxHi71vbuuqWW8uU0PQxKNADc764rGSSpcKroHgADuZWh1j");'></div>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="text-slate-100 font-bold text-lg group-hover:text-primary transition-colors">Zenith Peak Chalet</h4>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-xs">star</span>
+<span class="text-xs font-bold text-slate-300">4.8</span>
+</div>
+</div>
+<p class="text-slate-400 text-sm mb-2">Zermatt, Switzerland</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-lg">$1,550</span>
+<span class="text-slate-500 text-xs uppercase font-bold tracking-widest">/ Night</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden">
+<div class="absolute top-3 right-3 z-10 p-2 bg-background-dark/40 backdrop-blur-md rounded-full text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Traditional Japanese ryokan with warm lanterns reflecting in a koi pond at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_ViGZe_TP_Pw71qH2nKHTctKA-SXfTfJ0qmRp6r0k6Uk2gyFRsjcJgSwetHekY_EQpaUCgQMELLjPsSlg-dQU1yZfHOd2Sj_mDSLJtnOqcsWTUQqzkaq9Kq92gP1Pk07ge6ZGqWwzPslPEY9gHWNcOSfNQXrJazO4AX2y23XJ5U4kqVYUbB1plCfJfVY7QLhHoh1H97vAKE53BihY1NIbd6e6qHVbYrfO67cO7Jqxns_TAduap_oUobrCoYkHVAFSQ_HvOP3n3EDZ");'></div>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="text-slate-100 font-bold text-lg group-hover:text-primary transition-colors">Midnight Willow Ryokan</h4>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-xs">star</span>
+<span class="text-xs font-bold text-slate-300">4.9</span>
+</div>
+</div>
+<p class="text-slate-400 text-sm mb-2">Kyoto, Japan</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-lg">$620</span>
+<span class="text-slate-500 text-xs uppercase font-bold tracking-widest">/ Night</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Magazine Style Quote Section -->
+<section class="my-20 bg-background-dark/40 rounded-3xl p-12 border border-primary/10 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">format_quote</span>
+<h2 class="text-white text-3xl italic font-light max-w-2xl leading-relaxed">
+                        "The night is more alive and more richly colored than the day. In our sanctuaries, we embrace the mystery of the velvet sky."
+                    </h2>
+<p class="mt-6 text-primary font-bold uppercase tracking-[0.2em] text-xs">— Elara Thorne, Creative Director</p>
+</section>
+</main>
+<!-- Sidebar/Menu Contextual (Using the components list inspiration) -->
+<footer class="border-t border-primary/10 bg-background-dark/60 py-10 px-6">
+<div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">nights_stay</span>
+<h2 class="text-white text-lg font-bold tracking-tight">SANCTUARIES</h2>
+</div>
+<p class="text-slate-400 text-xs leading-relaxed">Defining the art of nocturnal luxury. Our curation focuses on atmosphere, intimacy, and the magic of twilight.</p>
+</div>
+<div>
+<h4 class="text-primary font-bold text-xs uppercase tracking-widest mb-6">Discover</h4>
+<ul class="flex flex-col gap-4 text-slate-300 text-sm">
+<li><a class="hover:text-white transition-colors" href="#">Curated Collections</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Boutique Stays</a></li>
+<li><a class="hover:text-white transition-colors" href="explore_tunisia.html">Private Experiences</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-bold text-xs uppercase tracking-widest mb-6">Support</h4>
+<ul class="flex flex-col gap-4 text-slate-300 text-sm">
+<li><a class="hover:text-white transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Cancellation Options</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Neighborhood Support</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-bold text-xs uppercase tracking-widest mb-6">Newsletter</h4>
+<p class="text-slate-400 text-xs mb-4">Join our list for exclusive nocturnal escapes.</p>
+<div class="flex rounded-lg overflow-hidden border border-primary/20">
+<input class="bg-transparent border-none focus:ring-0 text-xs w-full px-4 text-slate-100" placeholder="Email address" type="email"/>
+<button class="bg-primary px-4 py-2 text-white text-xs font-bold">JOIN</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1400px] mx-auto mt-12 pt-8 border-t border-primary/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-slate-500 text-[10px] tracking-widest uppercase">© 2024 SANCTUARIES &amp; STAYS. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer text-xl">social_leaderboard</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer text-xl">camera</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer text-xl">share</span>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

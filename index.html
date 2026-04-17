@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DD Adventure - Project Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0a0a0c;
+            --card-bg: #16161a;
+            --accent-color: #c5a059;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0a8;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 80px 40px 40px;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #fff, #c5a059);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+            position: relative;
+            cursor: pointer;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(197, 160, 89, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .image-container {
+            width: 100%;
+            height: 200px;
+            background: #222;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+            opacity: 0.8;
+        }
+
+        .card:hover .image-container img {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            text-transform: capitalize;
+        }
+
+        .card-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            padding: 4px 12px;
+            border-radius: 100px;
+            background: rgba(197, 160, 89, 0.1);
+            color: var(--accent-color);
+            margin-bottom: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .view-btn {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .view-btn::after {
+            content: '→';
+            transition: var(--transition);
+        }
+
+        .card:hover .view-btn::after {
+            transform: translateX(5px);
+        }
+
+        footer {
+            padding: 60px 40px;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 80px;
+        }
+
+        .search-bar {
+            max-width: 500px;
+            margin: 40px auto;
+            position: relative;
+        }
+
+        .search-bar input {
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 15px 25px;
+            border-radius: 100px;
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .search-bar input:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 4px rgba(197, 160, 89, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DD Adventure</h1>
+        <p>Curated design collection of premium travel and luxury aviation interfaces.</p>
+        
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search experiences...">
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="gallery-grid" id="gallery">
+            <!-- Cards will be generated here -->
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 DD Adventure. All rights reserved.
+    </footer>
+
+    <script>
+        const pages = [
+            "explore_tunisia",
+            "explore_tunisia_interactive_map_light",
+            "guest_reflections_luminous_luxury",
+            "guest_reflections_night_mode",
+            "guest_reflections_night_mode_with_search",
+            "home_authentic_luxury_v2",
+            "home_authentic_luxury_v2_night",
+            "inquiry_contact_luminous_luxury",
+            "inquiry_night_mode",
+            "private_aviation_luminous_luxury",
+            "private_aviation_night_mode_1",
+            "private_aviation_night_mode_2",
+            "sanctuaries_night_mode",
+            "sanctuaries_night_mode_with_search",
+            "sanctuaries_stays_luminous_luxury",
+            "the_elite_fleet_luminous_luxury",
+            "the_fleet_night_mode",
+            "the_fleet_night_mode_with_search",
+            "the_journal_luminous_luxury",
+            "the_journal_night_mode"
+        ];
+
+        const gallery = document.getElementById('gallery');
+        const searchInput = document.getElementById('searchInput');
+
+        function renderGallery(filter = '') {
+            gallery.innerHTML = '';
+            const filteredPages = pages.filter(p => p.replace(/_/g, ' ').includes(filter.toLowerCase()));
+            
+            filteredPages.forEach(page => {
+                const title = page.replace(/_/g, ' ');
+                const type = page.includes('night') ? 'Night Mode' : 'Luminous Luxury';
+                
+                const card = document.createElement('a');
+                card.className = 'card';
+                card.href = `pages/${page}.html`;
+                
+                card.innerHTML = `
+                    <div class="image-container">
+                        <img src="images/${page}.png" alt="${title}" onerror="this.src='https://via.placeholder.com/400x250?text=No+Preview'">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">${type}</span>
+                        <div class="card-title">${title}</div>
+                        <div class="view-btn">Explore Design</div>
+                    </div>
+                `;
+                gallery.appendChild(card);
+            });
+        }
+
+        searchInput.addEventListener('input', (e) => {
+            renderGallery(e.target.value);
+        });
+
+        renderGallery();
+    </script>
+</body>
+</html>
